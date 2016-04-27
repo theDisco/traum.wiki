@@ -2,6 +2,47 @@
 
 ## Listing
 
+### Occupancy
+
+Endpoint | Implemented
+-------- | -----------
+GET /listing/:listing_id/occupancy | :no_entry_sign: 
+POST /listing/:listing_id/occupancy| :no_entry_sign: 
+PATCH /listing/:listing_id/occupancy | :no_entry_sign: 
+GET /listing/:listing_id/occupancy[/:occupancy_id] | :no_entry_sign: 
+PATCH /listing/:listing_id/occupancy[/:occupancy_id] | :no_entry_sign: 
+PUT /listing/:listing_id/occupancy[/:occupancy_id] | :no_entry_sign: 
+
+### Occupancy
+
+Endpoint | Implemented
+-------- | -----------
+GET /listing/:listing_id/occupancy | :no_entry_sign: 
+POST /listing/:listing_id/occupancy| :no_entry_sign: 
+PATCH /listing/:listing_id/occupancy | :no_entry_sign: 
+GET /listing/:listing_id/occupancy[/:occupancy_id] | :no_entry_sign: 
+PATCH /listing/:listing_id/occupancy[/:occupancy_id] | :no_entry_sign: 
+PUT /listing/:listing_id/occupancy[/:occupancy_id] | :no_entry_sign: 
+
+### PriceTable
+
+Endpoint | Implemented
+-------- | -----------
+GET /listing/:listing_id/price-table | :no_entry_sign: 
+POST /listing/:listing_id/price-table | :no_entry_sign: 
+DELETE /listing/:listing_id/price-table | :no_entry_sign: 
+PATCH /listing/:listing_id/price-table | :no_entry_sign: 
+GET /listing/:listing_id/price-table[/:price_table_id] | :no_entry_sign: 
+PATCH /listing/:listing_id/price-table[/:price_table_id] | :no_entry_sign: 
+PUT /listing/:listing_id/price-table[/:price_table_id] | :no_entry_sign: 
+
+### PaymentOption
+
+Endpoint | Implemented
+-------- | -----------
+GET /payment-option[/:listing_id] | :white_check_mark: 
+PATCH /payment-option[/:listing_id] | :white_check_mark: 
+
 ### Picture
 
 Endpoint | Implemented
