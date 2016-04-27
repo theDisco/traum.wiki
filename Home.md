@@ -50,3 +50,24 @@ Endpoint | Implemented
 GET /listing/:listing_id/picture/:picture_id/picture-title | :white_check_mark: 
 GET /listing/:listing_id/picture/:picture_id/picture-title[/:picture_title_id] | :white_check_mark: 
 PATCH /listing/:listing_id/picture/:picture_id/picture-title[/:picture_title_id] | :white_check_mark: 
+
+### AdditionalCharge
+
+Endpoint | Implemented
+-------- | -----------
+GET /listing/:listing_id/additional-charge | :no_entry_sign: 
+POST /listing/:listing_id/additional-charge | :no_entry_sign: 
+DELETE /listing/:listing_id/additional-charge | :no_entry_sign: 
+GET /listing/:listing_id/additional-charge[/:additional_charge_id] | :no_entry_sign: 
+PATCH /listing/:listing_id/additional-charge[/:additional_charge_id] | :no_entry_sign: 
+DELETE /listing/:listing_id/additional-charge[/:additional_charge_id] | :no_entry_sign: 
+
+### Arrival
+
+Endpoint | Implemented
+-------- | -----------
+GET /listing/:listing_id/arrival | :white_check_mark: 
+POST /listing/:listing_id/arrival | :white_check_mark: 
+DELETE /listing/:listing_id/arrival | :white_check_mark: 
+GET /listing/:listing_id/arrival[/:arrival_id] | :white_check_mark: 
+DELETE /listing/:listing_id/arrival[/:arrival_id] | :white_check_mark: 
