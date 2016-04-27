@@ -13,17 +13,6 @@ GET /listing/:listing_id/occupancy[/:occupancy_id] | :no_entry_sign:
 PATCH /listing/:listing_id/occupancy[/:occupancy_id] | :no_entry_sign: 
 PUT /listing/:listing_id/occupancy[/:occupancy_id] | :no_entry_sign: 
 
-### Occupancy
-
-Endpoint | Implemented
--------- | -----------
-GET /listing/:listing_id/occupancy | :no_entry_sign: 
-POST /listing/:listing_id/occupancy| :no_entry_sign: 
-PATCH /listing/:listing_id/occupancy | :no_entry_sign: 
-GET /listing/:listing_id/occupancy[/:occupancy_id] | :no_entry_sign: 
-PATCH /listing/:listing_id/occupancy[/:occupancy_id] | :no_entry_sign: 
-PUT /listing/:listing_id/occupancy[/:occupancy_id] | :no_entry_sign: 
-
 ### PriceTable
 
 Endpoint | Implemented
