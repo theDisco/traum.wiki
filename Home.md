@@ -17,10 +17,10 @@ PUT /listing/:listing_id/occupancy[/:occupancy_id] | :no_entry_sign:
 
 Endpoint | Implemented
 -------- | -----------
-GET /listing/:listing_id/price-table | :no_entry_sign: 
-POST /listing/:listing_id/price-table | :no_entry_sign: 
-DELETE /listing/:listing_id/price-table | :no_entry_sign: 
-PATCH /listing/:listing_id/price-table | :no_entry_sign: 
+GET /listing/:listing_id/price-table | :white_check_mark: 
+POST /listing/:listing_id/price-table | :white_check_mark: 
+DELETE /listing/:listing_id/price-table | :white_check_mark: 
+PATCH /listing/:listing_id/price-table | :white_check_mark: 
 GET /listing/:listing_id/price-table[/:price_table_id] | :no_entry_sign: 
 PATCH /listing/:listing_id/price-table[/:price_table_id] | :no_entry_sign: 
 PUT /listing/:listing_id/price-table[/:price_table_id] | :no_entry_sign: 
