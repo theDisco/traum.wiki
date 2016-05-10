@@ -1,5 +1,15 @@
 # Roadmap
 
+## Documentation
+
+### TFW Client-API
+The Client-API is a REST compliant interface created and owned by traum-ferienwohnungen.
+
+[https://clientapi.traum-ferienwohnungen.de/apigility/documentation](https://clientapi.traum-ferienwohnungen.de/apigility/documentation)
+
+### theDisco/traum PHP Client
+Traum is a PHP Client for TFW Client-API.
+
 ## Listing
 
 ### Occupancy
