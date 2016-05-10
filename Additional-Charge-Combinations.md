@@ -58,7 +58,7 @@
 | sauna | 15 | per person | 2 |
 | sauna | 15 | unique | 5 |
 | sauna | 15 | per hour | 9 |
-|  | 15 | per usage | 13 |
+| sauna  | 15 | per usage | 13 |
 | pool | 16 | inclusive | 1 |
 | pool | 16 | per person | 2 |
 | pool | 16 | unique | 5 |
@@ -85,7 +85,7 @@
 | dog | 23 | inclusive | 1 |
 | dog | 23 | unique | 5 |
 | dog | 23 | per week | 11 |
-|  | 23 | per night | 10 |
+| dog  | 23 | per night | 10 |
 | air conditioner | 24 | inclusive | 1 |
 | air conditioner | 24 | unique | 5 |
 | air conditioner | 24 | per night | 10 |
