@@ -79,3 +79,14 @@ POST /listing/:listing_id/arrival | :white_check_mark:
 DELETE /listing/:listing_id/arrival | :white_check_mark: 
 GET /listing/:listing_id/arrival[/:arrival_id] | :white_check_mark: 
 DELETE /listing/:listing_id/arrival[/:arrival_id] | :white_check_mark: 
+
+### Room
+
+Endpoint | Implemented
+-------- | -----------
+GET /listing/:listing_id/room | :white_check_mark: 
+POST /listing/:listing_id/room | :white_check_mark: 
+DELETE /listing/:listing_id/room | :white_check_mark: 
+GET /listing/:listing_id/room[/:room_id] | :white_check_mark: 
+PATCH /listing/:listing_id/room[/:room_id] | :white_check_mark: 
+DELETE /listing/:listing_id/room[/:room_id] | :white_check_mark: 
